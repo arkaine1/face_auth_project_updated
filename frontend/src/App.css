@@ -1,0 +1,37 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { font-family: system-ui, sans-serif; background: #f5f5f5; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+
+.app { width: 400px; max-width: 96vw; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; }
+
+.hdr { padding: 18px 22px; border-bottom: 1px solid #e5e7eb; }
+.hdr h1 { font-size: 16px; font-weight: 600; }
+.hdr p  { font-size: 12px; color: #6b7280; margin-top: 2px; }
+
+.bdy { padding: 22px; }
+.dashboard { padding: 22px; }
+
+input { width: 100%; border: 1px solid #d1d5db; border-radius: 8px; padding: 9px 12px; font-size: 14px; margin-bottom: 10px; outline: none; display: block; }
+input:focus { border-color: #6b7280; }
+
+button { width: 100%; padding: 10px; background: #111; color: #fff; border: none; border-radius: 8px; font-size: 14px; font-weight: 500; cursor: pointer; margin-top: 4px; }
+button:hover { opacity: 0.85; }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+button.link { background: none; border: none; color: #6b7280; font-size: 13px; text-decoration: underline; margin-top: 10px; }
+
+.tabs { display: flex; gap: 8px; margin-bottom: 18px; }
+.tab { flex: 1; padding: 8px; border: 1px solid #e5e7eb; border-radius: 8px; background: none; color: #6b7280; font-size: 13px; }
+.tab.on { background: #111; color: #fff; border-color: transparent; }
+
+.ok  { color: #15803d; background: #dcfce7; padding: 9px 12px; border-radius: 8px; font-size: 13px; margin: 6px 0; }
+.err { color: #b91c1c; background: #fee2e2; padding: 9px 12px; border-radius: 8px; font-size: 13px; margin: 6px 0; }
+
+.badge { display: inline-flex; align-items: center; background: #dcfce7; color: #15803d; padding: 3px 10px; border-radius: 100px; font-size: 12px; margin-bottom: 14px; }
+
+.dashboard h2   { font-size: 20px; font-weight: 600; margin-bottom: 2px; }
+.dashboard .sub { color: #6b7280; font-size: 13px; margin-bottom: 16px; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.card { background: #f9fafb; border-radius: 8px; padding: 14px; }
+.card .lbl { font-size: 11px; color: #9ca3af; margin-bottom: 3px; }
+.card .val { font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
