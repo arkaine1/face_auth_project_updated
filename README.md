@@ -34,15 +34,3 @@ Backend URL:
 http://127.0.0.1:8000
 
 
-
-
-## To run the project:
-
-
-Backend Terminal:
-cd backend
-php artisan serve
-
-Frontend Terminal:
-cd frontend
-npm run dev
