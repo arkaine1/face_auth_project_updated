@@ -36,7 +36,7 @@ http://127.0.0.1:8000
 
 
 
-To run the project:
+## To run the project:
 
 
 Backend Terminal:
